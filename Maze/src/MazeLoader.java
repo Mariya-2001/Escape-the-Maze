@@ -1,5 +1,3 @@
-package org.example.frommariya.sprint5.mazeoop;
-
 import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
