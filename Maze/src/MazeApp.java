@@ -1,5 +1,3 @@
-package org.example.frommariya.sprint5.mazeoop;
-
 public class MazeApp {
     public static void main(String[] args){
         if(args.length == 0){
