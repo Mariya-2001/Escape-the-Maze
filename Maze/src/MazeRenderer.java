@@ -1,13 +1,8 @@
-package org.example.frommariya.sprint5.mazeoop;
-
-import java.util.Set;
-
 public class MazeRenderer {
-    public static void renderer(Maze maze, Position c,int frames){
+    public static void renderer(Maze maze, Position c, int frames){
         System.out.print("\033[H\033[2J"); //Clear the console
         System.out.flush();
         System.out.println("Maze Frame: "+frames+ "Current Position is: "+c);
-
 
         for(int x=0;x<maze.getRows();x++){
             for(int y=0;y<maze.getColumns();y++){
