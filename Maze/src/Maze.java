@@ -1,5 +1,3 @@
-package org.example.frommariya.sprint5.mazeoop;
-
 public class Maze {
     public static Position startMaze;
     public static Position exitMaze;
@@ -15,6 +13,7 @@ public class Maze {
         this.exitMaze = exitMaze;
 
         }
+
 
     public static boolean isValidMove(int x,int y){
         return x >=0 && x<rows
