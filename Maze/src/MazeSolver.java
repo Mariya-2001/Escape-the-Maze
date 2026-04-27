@@ -1,8 +1,5 @@
-package org.example.frommariya.sprint5.mazeoop;
-
 import java.util.Stack;
 import java.util.StringJoiner;
-import static org.example.frommariya.sprint5.mazeoop.Maze.startMaze;
 
 public class MazeSolver {
 
